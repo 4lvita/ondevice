@@ -1,0 +1,5 @@
+*.pdf binary
+*.png binary
+*.csv text eol=lf
+# Preserve whitespace in the published upstream prompt templates.
+configs/mobi-e2e_v2_agent_*.md whitespace=-blank-at-eol

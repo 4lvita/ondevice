@@ -1,0 +1,30 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.aws/
+.agents/
+.codex/
+*.pem
+*.key
+.git-credentials
+
+# Runtimes, weights and datasets
+.venv*/
+.runtimes/
+.cache/
+data/
+*.safetensors
+*.gguf
+
+# Raw run artifacts; reports/ contains curated, portable results
+logs/
+results/
+reports/*/response-audit.csv
+
+# Python and editor artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store

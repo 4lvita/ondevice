@@ -1,0 +1,28 @@
+qwen08: {id: Qwen/Qwen3.5-0.8B, priority: 1, port: 8001, gpu_memory: 0.25, dtype: bfloat16, adapter: qwen35, revision: main, mobile: MLX 4-bit candidate}
+owl2: {id: mPLUG/GUI-Owl-1.5-2B-Instruct, priority: 2, port: 8003, gpu_memory: 0.32, dtype: bfloat16, adapter: gui_owl, revision: main, mobile: MLX 4-bit conditional}
+qwen2: {id: Qwen/Qwen3.5-2B, priority: 3, port: 8002, gpu_memory: 0.30, dtype: bfloat16, adapter: qwen35, revision: main, mobile: MLX 4-bit candidate}
+qwen3vl2: {id: Qwen/Qwen3-VL-2B-Instruct, priority: 4, dtype: bfloat16, adapter: qwen3vl, revision: main, mobile: MLX 4-bit candidate}
+mai2: {id: Tongyi-MAI/MAI-UI-2B, priority: 5, dtype: bfloat16, adapter: mai_ui, revision: main, mobile: MLX 6-bit conditional}
+showui2: {id: showlab/ShowUI-2B, priority: 6, dtype: bfloat16, adapter: showui, revision: main, mobile: MLX 6-bit conditional}
+actor2: {id: microsoft/GUI-Actor-2B-Qwen2-VL, priority: 7, dtype: bfloat16, revision: main, adapter: gui_actor, status: planned, mobile: unverified}
+mobi2:
+  id: fengerhu1/MobiMind-1.5-2B-W8A8-0717
+  source: modelscope
+  priority: 8
+  dtype: W8A8
+  revision: f02848b6b7796988ea95df8f78a7b38bd71e2a90
+  port: 8010
+  runtime: MobiInfer
+  adapter: mobimind
+  mobile: Android/HarmonyOS
+mobibf2:
+  id: YYDH21/mobi0402_2B_halfimage_rl
+  source: modelscope
+  priority: 8
+  dtype: bfloat16
+  revision: 02bd014300496e99cedc74d47de6708a76dba22d
+  runtime: vllm
+  port: 8004
+  gpu_memory: 0.40
+  adapter: mobimind
+  mobile: source model
