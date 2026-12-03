@@ -1,0 +1,18 @@
+{
+  "verified_utc": "2026-12-03T13:04:25.522408+00:00",
+  "scores_sha256": "51eb45cf1cc507e47f657948dc10e3f8658066b186b3262f2d4a6cb2b3d82cf2",
+  "independent_pilot_pairs": 60,
+  "unique_full_pairs": 20680,
+  "by_cohort": {
+    "prior_100": 1200,
+    "new_only": 19480
+  },
+  "transport_errors": {
+    "pilot": 0,
+    "full": 0
+  },
+  "all_model_revisions_and_bf16_verified": true,
+  "all_original_checksums_verified": true,
+  "all_input_manifests_verified": true,
+  "frozen_evaluation_code_verified": true
+}

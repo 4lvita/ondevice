@@ -1,0 +1,49 @@
+[
+  {
+    "dataset": "screenspot-mobile",
+    "sample_id": "ss-391",
+    "revision": "7386eb340a78e29c44add97a5958915864e7f3af",
+    "width": 1170,
+    "height": 2532,
+    "instruction": "disable the allow siri when locked option",
+    "bbox_xyxy_px": [
+      913,
+      717,
+      1077,
+      822
+    ]
+  },
+  {
+    "dataset": "venusbench-gd",
+    "sample_id": "venus-element-36",
+    "revision": "7e5714566f912203c9989b06ef4c08bdf913e3fa",
+    "width": 1080,
+    "height": 2340,
+    "instruction": "Find the text that says \"Agree and continue.\"",
+    "bbox_xyxy_px": [
+      48,
+      1712,
+      1015,
+      1818
+    ]
+  },
+  {
+    "dataset": "androidcontrol-star",
+    "sample_id": "acs-13218-6",
+    "revision": "4cff8eebea019ca8652b94d20f90af813abd1a1b",
+    "width": 1080,
+    "height": 2400,
+    "instruction": "I need to set a reminder for a meeting that will take place on October 5 at 5 p.m",
+    "bbox_xyxy_px": [
+      487,
+      1183,
+      590,
+      1288
+    ],
+    "reference_action": {
+      "action_type": "click",
+      "x": 538,
+      "y": 1235
+    }
+  }
+]
