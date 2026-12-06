@@ -15,8 +15,8 @@ WSL PC에서 모델 4개를 5개 조건으로 실행했다. 각 조건은 Screen
 
 ## 읽을 자료
 
-- [종합 보고서 PDF](reports/2026-12-03/gui-vlm-benchmark.pdf) · [온라인 열람용 보고서](reports/2026-12-03/report.md) — 데이터셋별 실제 화면과 라벨, 모델 계보도, 전체 성능 그래프, 실패 원인.
-- [조건별 성능 CSV](reports/2026-12-03/performance.csv) · [샘플별 판정 CSV](reports/2026-12-03/sample-verdicts.csv) — 엄격 채점과 형식 복원 결과.
+- [종합 보고서 PDF](reports/2026-12-03-full-bf16/gui-vlm-benchmark-full-bf16.pdf) · [온라인 열람용 보고서](reports/2026-12-03-full-bf16/report.md) — 데이터셋별 실제 화면과 라벨, 모델 계보도, 전체 성능 그래프, 실패 원인.
+- [조건별 성능 CSV](reports/2026-12-03-full-bf16/performance.csv) · [샘플별 판정 CSV](reports/2026-12-03-full-bf16/sample-verdicts.csv) — 엄격 채점과 형식 복원 결과.
 - [실행 안내](docs/running.md) · [검증 설계 원문 PDF](gui_vlm_validation_guide_revised.pdf) · [프로젝트 지침](AGENTS.md).
 
 ## 구조
